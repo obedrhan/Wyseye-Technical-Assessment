@@ -151,6 +151,14 @@ docker run --rm -p 8000:8000 coco-seg-api
 
 The API endpoints are identical to the FastAPI usage above.
 
+Docker image: obedrhan/wyseye-assessment:latest
+
+Pull and run the image:
+```bash
+docker pull obedrhan/wyseye-assessment:latest
+docker run --rm -p 8000:8000 obedrhan/wyseye-assessment:latest
+```
+
 
 ## Training Steps
 
